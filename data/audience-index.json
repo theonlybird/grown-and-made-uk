@@ -1160,42 +1160,6 @@
    "children": 0
   }
  },
- "christys": {
-  "id": "christys",
-  "name": "Christys' London",
-  "platform": "shopify",
-  "items": 125,
-  "checked": "2026-09-03",
-  "collections": 39,
-  "evidence": {
-   "men": {
-    "strong": 0,
-    "medium": 0,
-    "weak": 0,
-    "quotes": []
-   },
-   "women": {
-    "strong": 0,
-    "medium": 0,
-    "weak": 0,
-    "quotes": []
-   },
-   "children": {
-    "strong": 0,
-    "medium": 0,
-    "weak": 0,
-    "quotes": []
-   }
-  },
-  "audience": null,
-  "confidence": "none",
-  "basis": "no audience named clearly enough",
-  "scores": {
-   "men": 0,
-   "women": 0,
-   "children": 0
-  }
- },
  "hiut-denim": {
   "id": "hiut-denim",
   "name": "Hiut Denim Co.",

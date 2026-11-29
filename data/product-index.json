@@ -3363,59 +3363,6 @@
   ],
   "checked": "2026-08-01"
  },
- "christys": {
-  "id": "christys",
-  "shopify": true,
-  "platform": "shopify",
-  "vocabVersion": 3,
-  "productCount": 128,
-  "tags": [
-   "cashmere & merino",
-   "hats & caps",
-   "tweed & woven goods"
-  ],
-  "tagConfidence": {
-   "cashmere & merino": "weak",
-   "hats & caps": "strong",
-   "tweed & woven goods": "strong"
-  },
-  "tagCounts": {
-   "hats & caps": 161,
-   "tweed & woven goods": 27,
-   "cashmere & merino": 4
-  },
-  "tagEvidence": {
-   "hats & caps": "Wide Brim Straw Hat",
-   "tweed & woven goods": "Balmoral Tweed Flat Cap in Z524 Flat Cap",
-   "cashmere & merino": "8 piece Cashmere Flat Cap in navy"
-  },
-  "gatedOut": [],
-  "observedTypes": [
-   "Boaters",
-   "Bowlers",
-   "Boxes",
-   "Caps",
-   "Fedoras",
-   "Hat Boxes",
-   "Panama",
-   "Panamas",
-   "Top Hats",
-   "Trilbies",
-   "Tweeds",
-   "cap"
-  ],
-  "sample": [
-   "Trilby Superfino Panama",
-   "Christys' NEW Sorrento Panama",
-   "Christys' NEW Elba Panama",
-   "Christys' NEW Ibiza Panama",
-   "Christys' Capri Panama",
-   "Sefton Loden Baseball",
-   "Wide Brim Straw Hat",
-   "Evelyn Cloche"
-  ],
-  "checked": "2026-08-01"
- },
  "ettinger": {
   "id": "ettinger",
   "shopify": true,
@@ -6055,13 +6002,6 @@
    "leather belt vintage rioja"
   ],
   "checked": "2026-08-01"
- },
- "llwynhelyg": {
-  "id": "llwynhelyg",
-  "shopify": false,
-  "platform": null,
-  "reason": "no-feed-found",
-  "checked": "2026-07-31"
  },
  "knitsley": {
   "id": "knitsley",
@@ -24894,13 +24834,6 @@
  },
  "harriet-kelsall": {
   "id": "harriet-kelsall",
-  "shopify": false,
-  "platform": null,
-  "reason": "no-feed-found",
-  "checked": "2026-08-01"
- },
- "hockley-mint": {
-  "id": "hockley-mint",
   "shopify": false,
   "platform": null,
   "reason": "no-feed-found",
