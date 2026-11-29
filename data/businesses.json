@@ -18974,5 +18974,52 @@
     ],
     "nation": "England",
     "county": "Dorset"
+  },
+  {
+    "id": "rodgers-wostenholm",
+    "name": "Rodgers Wostenholm Group",
+    "category": "cutlery",
+    "subcategory": "Pocket & Heritage Knives",
+    "tier": "silver",
+    "listing_type": "both",
+    "town": "Sheffield, South Yorkshire",
+    "address": "Little Mester Lane, Kelham Island Museum, Sheffield S3 8RY",
+    "lat": 53.3887,
+    "lng": -1.4715,
+    "website": "https://www.sheffieldcollectableknives.com",
+    "instagram": "",
+    "logo": "assets/logos/rodgers-wostenholm.png",
+    "description": "Home to the historic Joseph Rodgers (1682) and George Wostenholm names, with Sheffield Little Mesters hand-making pocket knives, Bowies and commando daggers at Kelham Island Museum.",
+    "tier_confidence": "medium",
+    "source": "verified-2026-11",
+    "product_tags": [
+      "cutlery & knives"
+    ],
+    "nation": "England",
+    "county": "South Yorkshire"
+  },
+  {
+    "id": "wentworth-pewter",
+    "name": "Wentworth Pewter",
+    "category": "cutlery",
+    "subcategory": "Pewterware & Tableware",
+    "tier": "silver",
+    "listing_type": "online_only",
+    "town": "Sheffield, South Yorkshire",
+    "address": "Monarch Works, Catley Road, Darnall, Sheffield S9 5JF",
+    "lat": 53.3889,
+    "lng": -1.4045,
+    "website": "https://www.wentworth-pewter.com",
+    "instagram": "https://www.instagram.com/wentworthpewter/",
+    "logo": "assets/logos/wentworth-pewter.png",
+    "description": "Family-run Sheffield pewter workshop since 1949, spinning, casting and hand-finishing lead-free English pewter tankards, hip flasks, quaichs and tableware at Monarch Works.",
+    "tier_confidence": "high",
+    "source": "verified-2026-11",
+    "product_tags": [
+      "tableware",
+      "silverware"
+    ],
+    "nation": "England",
+    "county": "South Yorkshire"
   }
 ]
